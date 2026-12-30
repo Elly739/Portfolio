@@ -30,7 +30,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Sora:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/images/profile.png">
 
   <!-- Icons -->
@@ -87,27 +87,23 @@
             <span class="typed-text"></span>
             <span class="cursor">|</span>
           </h2>
-          <p>Building intelligent systems, scalable applications, and premium digital experiences that feel effortless.</p>
+          <p>I build full-stack web and mobile applications and AI-enabled tools—from African language-learning and e-commerce products to campus platforms.</p>
           <div class="hero-buttons">
-            <a href="projects.html" class="btn btn-primary">View Projects</a>
-            <a href="contact.html" class="btn btn-outline">Contact Me</a>
+            <a href="#featured-work" class="btn btn-primary">View Projects</a>
+            <a href="contact.html" class="btn btn-outline">Start a Conversation</a>
           </div>
           <div class="hero-stats">
             <div class="hero-stat">
-              <span class="stat-value">9+</span>
-              <span class="stat-label">Projects Shipped</span>
+              <span class="stat-value">10</span>
+              <span class="stat-label">Portfolio Projects</span>
+            </div>
+            <div class="hero-stat">
+              <span class="stat-value">3</span>
+              <span class="stat-label">Experience Roles</span>
             </div>
             <div class="hero-stat">
               <span class="stat-value">24–48h</span>
-              <span class="stat-label">Response Time</span>
-            </div>
-            <div class="hero-stat">
-              <span class="stat-value">AI • Cloud</span>
-              <span class="stat-label">Focus Areas</span>
-            </div>
-            <div class="hero-stat">
-              <span class="stat-value">100%</span>
-              <span class="stat-label">Execution Focus</span>
+              <span class="stat-label">Typical Reply</span>
             </div>
           </div>
           <div class="social-links">
@@ -127,54 +123,81 @@
         </div>
         <div class="hero-image">
           <img src="assets/images/profile.png" alt="Okello Elly portrait" fetchpriority="high" width="280" height="280" decoding="async">
-          <div class="hero-orbit" aria-hidden="true"></div>
         </div>
       </div>
     </section>
 <section class="home-stack" aria-labelledby="home-stack-title">
   <div class="container">
     <div class="home-stack-heading">
-      <p class="eyebrow" id="home-stack-title">VECTOR / CORE COMPETENCY DISPATCH</p>
-      <p class="home-stack-domains"><span>#DistributedSystems</span><span>#AIEngineering</span><span>#AutonomousAI</span><span>#TechEcosystems</span></p>
+      <p class="eyebrow" id="home-stack-title">Core stack</p>
     </div>
     <div class="home-stack-list">
-      <span><b>Py</b> Python</span><span><b>JS</b> JavaScript</span><span><b>TS</b> TypeScript</span>
-      <span><b>KT</b> Kotlin</span><span><b>RN</b> React Native</span><span><b>Nx</b> Next.js</span><span><b>AI</b> Claude API</span>
+      <a href="about.html#skills">Python</a>
+      <a href="about.html#skills">TypeScript</a>
+      <a href="about.html#skills">React Native</a>
+      <a href="about.html#skills">Next.js</a>
+      <a href="about.html#skills">FastAPI</a>
+      <a href="about.html#skills">Claude API</a>
+      <a href="about.html#skills">Kotlin</a>
+    </div>
+  </div>
+</section>
+<section class="ui-reel-section" aria-label="Product interface showcase">
+  <div class="container">
+    <div class="ui-reel-window" id="uiReel">
+      <div class="ui-reel-topbar">
+        <div class="ui-reel-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <p>SHOWCASE <span>//</span> PRODUCT &amp; UI REEL</p>
+        <span class="ui-reel-live"><i aria-hidden="true"></i> SILENT LOOP</span>
+      </div>
+      <div class="ui-reel-screen">
+        <video class="ui-reel-video" id="productReel" autoplay muted loop playsinline preload="metadata" poster="assets/images/AI-Powered E-Commerce.png" aria-label="Silent looping showcase of the e-commerce, SmartWaste, and Campus Pulse interfaces">
+          <source src="assets/videos/product-reel.webm" type="video/webm">
+        </video>
+        <div class="ui-reel-caption" aria-hidden="true">Interfaces built for everyday use.</div>
+        <button class="ui-reel-toggle" id="uiReelToggle" type="button" aria-pressed="false" aria-label="Pause product reel">Pause</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="featured-work" id="featured-work" aria-labelledby="featured-work-title">
+  <div class="container">
+    <div class="featured-work-heading">
+      <div><p class="eyebrow">SELECTED WORK</p><h2 id="featured-work-title">A few things I’ve built</h2></div>
+      <a class="featured-work-all" href="projects.html">All projects <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="featured-work-grid">
+      <a class="featured-project" href="projects.html#ai-commerce">
+        <img src="assets/images/AI-Powered E-Commerce.png" alt="AI-powered e-commerce interface" loading="lazy" decoding="async" width="900" height="600">
+        <span class="featured-project-meta">WEB / AI</span><h3>AI-Powered E-Commerce</h3><p>Shopping, recommendations, and an AI assistant in one product.</p>
+      </a>
+      <a class="featured-project" href="projects.html#smartwaste">
+        <img src="assets/images/Smarwaste.jpg" alt="SmartWaste interface" loading="lazy" decoding="async" width="900" height="600">
+        <span class="featured-project-meta">WEB / FULL STACK</span><h3>SmartWaste</h3><p>Waste tracking with bin logging, rewards, and admin oversight.</p>
+      </a>
+      <a class="featured-project" href="projects.html#campus-pulse">
+        <img src="assets/images/campus-buzz.png" alt="Campus Pulse event discovery interface" loading="lazy" decoding="async" width="900" height="600">
+        <span class="featured-project-meta">WEB / MOBILE</span><h3>Campus Pulse</h3><p>A campus events platform for discovery, submissions, and RSVPs.</p>
+      </a>
     </div>
   </div>
 </section>
 <section class="highlights">
       <div class="container highlights-grid">
         <div class="highlight-card" data-reveal>
-          <p class="highlight-label">Featured Work</p>
-          <h3>Featured Work</h3>
-          <p>9 real-world platforms spanning web, interactive, and growth-tech.</p>
+          <p class="highlight-label">Current role</p>
+          <h3>Momentum Labs</h3>
+          <p>AI &amp; Mobile Development Intern contributing to AfroNative, an African language-learning app built with React Native.</p>
         </div>
         <div class="highlight-card" data-reveal>
-          <p class="highlight-label">Core Strengths</p>
-          <h3>Cloud • Data • AI</h3>
-          <p>Scalable systems and intelligent product features.</p>
+          <p class="highlight-label">Previous role</p>
+          <h3>Flyrank</h3>
+          <p>Front-End Engineering Intern building and improving features, interfaces, and user experiences.</p>
         </div>
         <div class="highlight-card" data-reveal>
-          <p class="highlight-label">Collaboration</p>
-          <h3>Fast, Reliable Delivery</h3>
-          <p>Clear communication, fast iterations, clean handoffs.</p>
-        </div>
-      </div>
-    </section>
-<section class="proof">
-      <div class="container proof-grid" data-reveal>
-        <div class="proof-item">
-          <h3>6+</h3>
-          <p>Projects shipped</p>
-        </div>
-        <div class="proof-item">
-          <h3>3+</h3>
-          <p>Domains explored</p>
-        </div>
-        <div class="proof-item">
-          <h3>24–48h</h3>
-          <p>Typical response time</p>
+          <p class="highlight-label">Community</p>
+          <h3>Aspire Institute</h3>
+          <p>Alumni Channel Lead for Climate/Sustainability &amp; Education; volunteer moderator with the Aspire Leaders Program.</p>
         </div>
       </div>
     </section>

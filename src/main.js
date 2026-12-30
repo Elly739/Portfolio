@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const typedTextElement = document.querySelector('.typed-text');
   if (typedTextElement) {
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const phrases = ['Software Engineer', 'Systems Architect', 'Innovation Strategist', 'Human-AI Collaboration Advocate'];
+    const phrases = ['AI-Enabled Product Development', 'Full-Stack & Mobile', 'Cloud & DevOps'];
     const cursor = document.querySelector('.cursor');
     const separators = ['|', '✦', '•', '→', '◆', '║'];
     let sepIndex = 0;
@@ -62,6 +62,38 @@ document.addEventListener('DOMContentLoaded', () => {
         tick();
       }
     }
+  }
+
+  const productReel = document.getElementById('productReel');
+  const uiReelToggle = document.getElementById('uiReelToggle');
+  if (productReel && uiReelToggle) {
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const updateReelButton = (paused) => {
+      uiReelToggle.setAttribute('aria-pressed', String(paused));
+      uiReelToggle.setAttribute('aria-label', `${paused ? 'Play' : 'Pause'} product reel`);
+      uiReelToggle.textContent = paused ? 'Play' : 'Pause';
+    };
+    const playReel = async () => {
+      try {
+        await productReel.play();
+        updateReelButton(false);
+      } catch {
+        productReel.pause();
+        updateReelButton(true);
+      }
+    };
+    if (prefersReducedMotion) {
+      productReel.pause();
+      updateReelButton(true);
+    } else {
+      playReel();
+    }
+    productReel.addEventListener('play', () => updateReelButton(false));
+    productReel.addEventListener('pause', () => updateReelButton(true));
+    uiReelToggle.addEventListener('click', () => {
+      if (productReel.paused) playReel();
+      else productReel.pause();
+    });
   }
 
   const yearElement = document.getElementById('year');
