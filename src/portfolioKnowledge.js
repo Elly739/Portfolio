@@ -217,9 +217,17 @@ export const portfolioKnowledge = {
       category: 'AI and sustainability',
       role: 'Builder',
       summary:
-        'A full-stack waste disposal MVP with bin logging, reward mechanics, impact tracking, and an admin overview.',
+        'A campus-focused smart waste innovation combining QR-based disposal logging, user rewards, and operational data to encourage better disposal habits and improve waste collection visibility. The Star profiled the project and its approach to changing disposal behaviour.',
       technologies: ['Full-stack development', 'JavaScript', 'HTML', 'CSS'],
-      highlights: ['Encourages better disposal habits through a structured, measurable workflow.']
+      highlights: [
+        'Uses a QR-based flow and reward points to encourage people to sort and dispose of waste correctly.',
+        'Captures bin-use patterns that could help make collection more responsive to demand.',
+        'Featured in The Star as a student-led waste-management innovation.'
+      ],
+      links: {
+        github: 'https://github.com/Elly739/Smartwaste.ke',
+        press: 'https://www.the-star.co.ke/technology/2026-04-30-from-campus-to-clean-cities-zetech-student-unveils-smartwaste-innovation'
+      }
     },
     {
       name: 'Chairman.Official Platform',

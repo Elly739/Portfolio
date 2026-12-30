@@ -691,6 +691,20 @@ nav { display: flex; align-items: center; gap: 18px; }
 .tech-stack span { background: rgba(20, 184, 166, 0.15); color: var(--primary-light); padding: 4px 10px; border-radius: 15px; font-size: 0.8rem; }
 
 .project-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.project-press {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+  padding: 9px 11px;
+  border-left: 2px solid #f59e0b;
+  background: rgba(245, 158, 11, .06);
+  color: #cbd5e1;
+  font-size: .72rem;
+}
+.project-press > i { color: #f59e0b; }
+.project-press a { color: #fbbf24; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.project-press a:hover { color: #fde68a; }
 
 /* Brand Strip */
 .brand-strip { background: var(--bg-secondary); }

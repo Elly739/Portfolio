@@ -4,6 +4,7 @@ const formatProject = project => {
     details.push(`Technologies: ${project.technologies.join(', ')}.`);
   }
   if (project.links && project.links.github) details.push(`GitHub: ${project.links.github}.`);
+  if (project.links && project.links.press) details.push(`Press coverage: ${project.links.press}.`);
   if (Array.isArray(project.highlights) && project.highlights.length) details.push(project.highlights.join(' '));
   return details.join(' ');
 };
