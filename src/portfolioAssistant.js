@@ -61,7 +61,7 @@ export function buildLocalAnswer(question, knowledge = {}) {
   if (/\b(react native|afronative)\b/.test(lower)) {
     const role = experience.find(item => /afronative/i.test(`${item.summary} ${item.role}`));
     return role
-      ? `Elly is contributing to AfroNative at ${role.organization} as an ${role.role}. ${role.summary}`
+      ? `Elly worked on AfroNative at ${role.organization} as an ${role.role} (${role.period}). ${role.summary}`
       : "React Native is listed among Elly's skills, with mobile-development work described in the portfolio.";
   }
 

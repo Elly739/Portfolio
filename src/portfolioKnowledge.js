@@ -30,8 +30,8 @@ export const portfolioKnowledge = {
     {
       role: 'AI & Mobile Development Intern',
       organization: 'Momentum Labs',
-      period: 'August 2026 – Present',
-      summary: 'Contributing to AfroNative, an AI-powered African language learning platform built with React Native focused on practical, mobile-first language education. Developing mobile-first learning experiences incorporating native African languages, pronunciation feedback, conversational learning, and interactive lessons.'
+      period: 'August 2026 – November 2026',
+      summary: 'Contributed to AfroNative, an African language-learning platform built with React Native, helping develop mobile-first learning experiences, interactive lessons, and language practice features.'
     },
     {
       role: 'Front-End Engineering Intern',
@@ -254,5 +254,5 @@ export const portfolioKnowledge = {
     }
   ],
   resumeSummary:
-    'Okello Elly is a Software Engineering student at Zetech University focused on full-stack applications, AI, mobile development with React Native, cloud and DevOps foundations, networking, and system design. He contributes to AfroNative at Momentum Labs and serves as Alumni Channel Lead for Climate/Sustainability & Education at Aspire Institute, as well as a Community Volunteer Moderator for the Aspire Leaders Program. His projects span AI, edtech, e-commerce, sustainability, social discovery, simulations, and campus platforms.'
+    'Okello Elly is a Software Engineering student at Zetech University focused on full-stack applications, AI, mobile development, cloud and DevOps foundations, networking, and system design. He is currently building personal projects including NEXUS IoT, RoadSense AI, Afterglow, and HushNote. He previously completed an AI and Mobile Development internship at Momentum Labs, contributing to AfroNative, and serves as Alumni Channel Lead for Climate/Sustainability & Education at Aspire Institute, as well as a Community Volunteer Moderator for the Aspire Leaders Program.'
 };
