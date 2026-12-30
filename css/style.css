@@ -3188,6 +3188,14 @@ body.page-contact.light-mode .page-hero::after { --page-hero-image: url('../asse
   letter-spacing: .05em;
   text-transform: uppercase;
 }
+.page-projects .project-note {
+  margin: -4px 0 12px;
+  padding-left: 10px;
+  border-left: 2px solid #f59e0b;
+  color: #cbd5e1;
+  font-size: .74rem;
+  line-height: 1.5;
+}
 
 .page-contact .contact-card { max-width: none; margin: 0; text-align: left; }
 .page-contact .contact-layout {

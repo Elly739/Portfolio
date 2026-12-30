@@ -82,47 +82,18 @@
         <h2 class="section-title">Projects</h2>
         <div class="project-filters" role="group" aria-label="Project filters">
           <button class="filter-chip is-active" data-filter="all" aria-pressed="true">
-            <span class="chip-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" role="img" focusable="false">
-                <rect x="4" y="5" width="10" height="10" rx="2"></rect>
-                <rect x="10" y="9" width="10" height="10" rx="2"></rect>
-              </svg>
-            </span>
             All
           </button>
           <button class="filter-chip" data-filter="web" aria-pressed="false">
-            <span class="chip-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" role="img" focusable="false">
-                <circle cx="12" cy="12" r="9"></circle>
-                <path d="M3 12h18"></path>
-                <path d="M12 3a12 12 0 0 0 0 18"></path>
-                <path d="M12 3a12 12 0 0 1 0 18"></path>
-              </svg>
-            </span>
             Web
           </button>
           <button class="filter-chip" data-filter="ai" aria-pressed="false">
-            <span class="chip-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" role="img" focusable="false">
-                <rect x="6" y="6" width="12" height="12" rx="2"></rect>
-                <path d="M9 2v4"></path>
-                <path d="M15 2v4"></path>
-                <circle cx="10" cy="12" r="1"></circle>
-                <circle cx="14" cy="12" r="1"></circle>
-              </svg>
-            </span>
             AI/ML
           </button>
           <button class="filter-chip" data-filter="interactive" aria-pressed="false">
-            <span class="chip-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" role="img" focusable="false">
-                <path d="M4 20l6-6"></path>
-                <path d="M14 4l1.5 3 3 1.5-3 1.5L14 13l-1.5-3-3-1.5 3-1.5L14 4z"></path>
-                <path d="M17 14l.8 1.6 1.6.8-1.6.8-.8 1.6-.8-1.6-1.6-.8 1.6-.8.8-1.6z"></path>
-              </svg>
-            </span>
             Interactive
           </button>
+          <button class="filter-chip" data-filter="mobile" aria-pressed="false">Mobile</button>
         </div>
 
         <div class="project-card" id="ai-commerce" data-reveal data-category="ai">
@@ -148,6 +119,57 @@
             <div class="project-actions">
               <a href="https://github.com/Elly739/AI-Powered-E-Commerce-Platform" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on GitHub</a>
             </div>
+          </div>
+        </div>
+
+        <div class="project-card" id="nexus-iot" data-reveal data-category="interactive">
+          <div class="project-image">
+            <img src="assets/images/nexus-iot-cover.png" alt="NEXUS IoT simulated smart-home rooms and telemetry dashboard" loading="lazy" decoding="async" width="200" height="112">
+          </div>
+          <div class="project-info">
+            <h3><i class="fas fa-house-signal" aria-hidden="true"></i> NEXUS IoT</h3>
+            <p>A software-only smart-home simulator architecture: virtual C++ devices publish MQTT telemetry, while FastAPI stores device-reported state and streams updates for a planned React dashboard.</p>
+            <ul class="project-bullets"><li>Commands flow from the dashboard through FastAPI and MQTT to virtual devices; reported device state remains the source of truth.</li></ul>
+            <div class="tech-stack"><span>C++</span><span>MQTT</span><span>Mosquitto</span><span>FastAPI</span><span>SQLite</span><span>WebSockets</span><span>React</span><span>TypeScript</span></div>
+            <div class="project-actions"><a href="https://github.com/Elly739/Nexus-IOT" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on GitHub</a></div>
+          </div>
+        </div>
+
+        <div class="project-card" id="roadsense-ai" data-reveal data-category="ai">
+          <div class="project-image">
+            <img src="assets/images/roadsense-ai-cover.png" alt="RoadSense AI traffic-video review dashboard with vehicle tracks" loading="lazy" decoding="async" width="200" height="112">
+          </div>
+          <div class="project-info">
+            <h3><i class="fas fa-road" aria-hidden="true"></i> RoadSense AI</h3>
+            <p>A local traffic-video review prototype for vehicle detection and tracking, directional counts, and calibrated average-speed estimates.</p>
+            <ul class="project-bullets"><li>Reviews track crossings and gate-to-gate estimates in a local dashboard; missed detections or ID switches can affect results.</li></ul>
+            <p class="project-note">Research and planning estimates only; not certified for enforcement.</p>
+            <div class="tech-stack"><span>Python</span><span>YOLO11n</span><span>ByteTrack</span><span>OpenCV</span><span>JavaScript</span></div>
+            <div class="project-actions"><a href="https://github.com/Elly739/roadsense-ai" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on GitHub</a></div>
+          </div>
+        </div>
+
+        <div class="project-card" id="afterglow" data-reveal data-category="web">
+          <div class="project-image">
+            <img src="assets/images/afterglow-cover.png" alt="Afterglow event memory studio interface" loading="lazy" decoding="async" width="200" height="112">
+          </div>
+          <div class="project-info">
+            <h3><i class="fas fa-images" aria-hidden="true"></i> Afterglow</h3>
+            <p>A multi-event memory platform. The first milestone delivers a responsive studio, Supabase administrator authentication, and owner-isolated event management.</p>
+            <div class="tech-stack"><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>CSS</span></div>
+            <div class="project-actions"><a href="https://github.com/Elly739/AfterGlow" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on GitHub</a></div>
+          </div>
+        </div>
+
+        <div class="project-card" id="hushnote" data-reveal data-category="mobile">
+          <div class="project-image">
+            <img src="assets/images/hushnote-cover.png" alt="HushNote secure Android notes and settings interface" loading="lazy" decoding="async" width="200" height="112">
+          </div>
+          <div class="project-info">
+            <h3><i class="fas fa-lock" aria-hidden="true"></i> HushNote</h3>
+            <p>An offline-capable Android notes app built around privacy, simplicity, and control, with AES encryption at rest and salted SHA-256 password authentication.</p>
+            <div class="tech-stack"><span>Kotlin</span><span>Android</span><span>AES</span><span>SHA-256</span><span>Offline storage</span></div>
+            <div class="project-actions"><a href="https://github.com/Elly739/HushNote" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on GitHub</a></div>
           </div>
         </div>
 
