@@ -1,9 +1,9 @@
 export const portfolioKnowledge = {
   identity: {
     name: 'Okello Elly',
-    headline: 'Software Engineer | AI-Enabled Product Development | Full-Stack & Mobile | Cloud & DevOps',
+    headline: 'Software Engineering Student | Full-Stack & Mobile Development | AI-Enabled Products | Cloud & DevOps',
     summary:
-      'Okello Elly is a Software Engineer focused on AI-enabled product development, full-stack and mobile engineering, and cloud and DevOps. He builds intelligent systems, scalable applications, and practical digital products across web and mobile.',
+      'Okello Elly is a Software Engineering student and developer working across web, mobile, AI, and interactive systems. His projects explore practical ideas in education, commerce, energy, sustainability, community, connected devices, traffic analysis, and privacy.',
     availability: 'Open to freelance work, collaborations, contracts, and select projects. Typical response time is 24-48 hours.',
     contact: {
       email: 'okelloelly@zetech.ac.ke',
@@ -16,7 +16,7 @@ export const portfolioKnowledge = {
     {
       school: 'Zetech University',
       program: 'Bachelor of Science in Software Engineering',
-      period: '2025-2027',
+      period: '2023-2027',
       focus: 'Software architecture, data structures, algorithms, and modern development practices.'
     },
     {
@@ -37,7 +37,7 @@ export const portfolioKnowledge = {
       role: 'Front-End Engineering Intern',
       organization: 'Flyrank',
       period: 'July 2026',
-      summary: 'Building and improving front-end features, interfaces, and user experiences.'
+      summary: 'Built and improved front-end features, interfaces, and user experiences during a front-end engineering internship.'
     },
     {
       role: 'Freelance Developer',
@@ -135,6 +135,56 @@ export const portfolioKnowledge = {
         'Conversational learning and interactive lesson design.',
         'AI-powered pronunciation feedback and practical language education.'
       ]
+    },
+    {
+      name: 'NEXUS IoT',
+      category: 'IoT and interactive systems',
+      role: 'Builder',
+      summary:
+        'A software-only smart-home simulator. C++ virtual devices publish MQTT telemetry and subscribe to commands; Mosquitto routes messages, and a Python FastAPI service stores telemetry in SQLite and streams updates over WebSockets to a planned React dashboard. Device-reported state is the source of truth.',
+      technologies: ['TypeScript', 'Python', 'C++', 'MQTT', 'Mosquitto', 'FastAPI', 'SQLite', 'WebSockets', 'React'],
+      highlights: [
+        'Models device telemetry and command flows across virtual devices, a message broker, an API, and a dashboard.',
+        'Keeps reported device state authoritative when commands travel back through FastAPI and MQTT.'
+      ],
+      links: { github: 'https://github.com/Elly739/Nexus-IOT' }
+    },
+    {
+      name: 'RoadSense AI',
+      category: 'Computer vision and traffic analysis',
+      role: 'Builder',
+      summary:
+        'A local prototype that turns prerecorded road video into reviewable traffic measurements, including vehicle detection and tracking, directional counts, and calibrated average-speed estimates between measured gates.',
+      technologies: ['Python', 'YOLO11n', 'ByteTrack', 'OpenCV', 'JavaScript', 'HTML', 'CSS'],
+      highlights: [
+        'Reviews tracked vehicles and virtual-line crossings in a local dashboard.',
+        'Produces research and planning estimates; results can be affected by missed detections or ID switches and are not certified for enforcement.'
+      ],
+      links: { github: 'https://github.com/Elly739/roadsense-ai' }
+    },
+    {
+      name: 'Afterglow',
+      category: 'Web and event management',
+      role: 'Builder',
+      summary:
+        'A multi-event memory platform whose first milestone provides a responsive Afterglow Studio foundation, Supabase administrator authentication, and owner-isolated event management.',
+      technologies: ['TypeScript', 'CSS', 'Supabase', 'PostgreSQL', 'PL/pgSQL'],
+      highlights: [
+        'Provides an event-management foundation with authenticated administration and owner-scoped event data.'
+      ],
+      links: { github: 'https://github.com/Elly739/AfterGlow' }
+    },
+    {
+      name: 'HushNote',
+      category: 'Android and privacy',
+      role: 'Builder',
+      summary:
+        'An offline-capable personal notes and settings application for Android, built around privacy, simplicity, and user control.',
+      technologies: ['Kotlin', 'Android', 'AES encryption', 'SHA-256', 'Offline storage'],
+      highlights: [
+        'Encrypts notes at rest with AES and uses salted SHA-256 password authentication.'
+      ],
+      links: { github: 'https://github.com/Elly739/HushNote' }
     },
     {
       name: 'AI-Powered E-Commerce Platform',
@@ -254,5 +304,5 @@ export const portfolioKnowledge = {
     }
   ],
   resumeSummary:
-    'Okello Elly is a Software Engineering student at Zetech University focused on full-stack applications, AI, mobile development, cloud and DevOps foundations, networking, and system design. He is currently building personal projects including NEXUS IoT, RoadSense AI, Afterglow, and HushNote. He previously completed an AI and Mobile Development internship at Momentum Labs, contributing to AfroNative, and serves as Alumni Channel Lead for Climate/Sustainability & Education at Aspire Institute, as well as a Community Volunteer Moderator for the Aspire Leaders Program.'
+    'Okello Elly is a Software Engineering student at Zetech University and a developer working across web, mobile, AI, and interactive systems. His projects explore education, commerce, energy, sustainability, community, connected devices, traffic analysis, and privacy, including NEXUS IoT, RoadSense AI, Afterglow, and HushNote. His experience includes freelance development, a completed front-end internship at Flyrank, and a completed AI and Mobile Development internship at Momentum Labs, where he contributed to AfroNative. He also serves as Alumni Channel Lead for Climate/Sustainability & Education at Aspire Institute and volunteered as a Community Moderator for the Aspire Leaders Program.'
 };

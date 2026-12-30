@@ -3,6 +3,7 @@ const formatProject = project => {
   if (Array.isArray(project.technologies) && project.technologies.length) {
     details.push(`Technologies: ${project.technologies.join(', ')}.`);
   }
+  if (project.links && project.links.github) details.push(`GitHub: ${project.links.github}.`);
   if (Array.isArray(project.highlights) && project.highlights.length) details.push(project.highlights.join(' '));
   return details.join(' ');
 };
@@ -104,8 +105,8 @@ export function buildLocalAnswer(question, knowledge = {}) {
 
   if (/\b(ai|artificial intelligence|machine learning|ml)\b/.test(lower)) {
     const aiProjects = projects.filter(project =>
-      /ai|machine|tensorflow|energy|sustainability|language learning|pronunciation/i.test(
-        `${project.category || ''} ${project.summary || ''} ${(project.technologies || []).join(' ')}`
+      /ai|machine|tensorflow|energy|sustainability|language learning|pronunciation|computer vision/i.test(
+        `${project.name || ''} ${project.category || ''} ${project.summary || ''} ${(project.technologies || []).join(' ')}`
       )
     );
     return aiProjects.length

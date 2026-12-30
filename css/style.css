@@ -3241,6 +3241,17 @@ body.page-contact.light-mode .page-hero::after { --page-hero-image: url('../asse
 .page-contact .contact-resume > div { display: flex; align-items: center; gap: 9px; color: #f8fafc; font-weight: 600; }
 .page-contact .contact-resume > div i { color: #f59e0b; }
 .page-contact .contact-resume .btn { width: auto; min-height: 36px; padding: 8px 11px; }
+.page-contact .contact-resume .btn-primary {
+  border-color: #38bdf8;
+  background: #38bdf8;
+  color: #07131f;
+  box-shadow: none;
+}
+.page-contact .contact-resume .btn-primary:hover {
+  border-color: #7dd3fc;
+  background: #7dd3fc;
+  box-shadow: 0 5px 14px rgba(56, 189, 248, .16);
+}
 .page-contact .contact-form .btn-primary { border-color: #38bdf8; background: #38bdf8; color: #07131f; box-shadow: none; }
 .page-contact .contact-form .btn-primary:hover { border-color: #7dd3fc; background: #7dd3fc; }
 .page-contact .form-field input:focus,
