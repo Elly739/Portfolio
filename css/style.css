@@ -2788,7 +2788,11 @@ body.page-home.light-mode .highlight-card p { color: #475569; }
   padding: 76px 5% 54px;
   background: #090d16;
 }
-.page-home .hero-container { width: 100%; }
+.page-home .hero-container {
+  width: min(100%, 1240px);
+  max-width: 1240px;
+  margin-inline: auto;
+}
 .page-home .hero-text h1,
 .page-home .hero-text h1 span,
 .page-home .hero-text h1 strong { color: #f8fafc; }
@@ -2799,7 +2803,9 @@ body.page-home.light-mode .highlight-card p { color: #475569; }
   inset: 0;
   background:
     radial-gradient(ellipse at 34% 48%, rgba(56, 189, 248, .055), transparent 34%),
-    radial-gradient(ellipse at 79% 45%, rgba(245, 158, 11, .065), transparent 28%);
+    radial-gradient(ellipse at 79% 45%, rgba(245, 158, 11, .065), transparent 28%),
+    radial-gradient(circle at 1px 1px, rgba(148, 163, 184, .14) .8px, transparent .9px);
+  background-size: auto, auto, 24px 24px;
   content: '';
   pointer-events: none;
 }
