@@ -2793,6 +2793,20 @@ body.page-home.light-mode .highlight-card p { color: #475569; }
 .page-home .hero-text h1 span,
 .page-home .hero-text h1 strong { color: #f8fafc; }
 .page-home .hero-text p { color: #cbd5e1; }
+.page-home .hero::before {
+  display: block;
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 34% 48%, rgba(56, 189, 248, .055), transparent 34%),
+    radial-gradient(ellipse at 79% 45%, rgba(245, 158, 11, .065), transparent 28%);
+  content: '';
+  pointer-events: none;
+}
+.page-home .hero-container { position: relative; z-index: 1; }
+.page-home .hero-text h2 { color: #f59e0b; }
+.page-home .hero-pill { color: #fbbf24; }
+.page-home .hero-pill::before { background: #f59e0b; box-shadow: 0 0 0 3px rgba(245, 158, 11, .1); }
 .page-home .hero-image { position: relative; z-index: 0; isolation: isolate; }
 .page-home .hero-image::before {
   display: block;
@@ -2800,14 +2814,23 @@ body.page-home.light-mode .highlight-card p { color: #475569; }
   z-index: -1;
   inset: -72px;
   border-radius: 50%;
-  background: radial-gradient(circle at 75% 40%, rgba(56, 189, 248, .08), transparent 55%);
+  background:
+    radial-gradient(circle at 75% 40%, rgba(245, 158, 11, .09), transparent 48%),
+    radial-gradient(circle at 28% 58%, rgba(56, 189, 248, .065), transparent 58%);
   content: '';
   pointer-events: none;
 }
-.page-home .hero-stat { border-left-color: rgba(255, 255, 255, .12); }
+.page-home .hero-stats { gap: 10px; }
+.page-home .hero-stat {
+  padding: 10px 12px;
+  border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, .03);
+}
+.page-home .hero-stat:first-child { padding-left: 12px; border-left: 1px solid rgba(255, 255, 255, .08); }
 .page-home .hero-buttons .btn-primary { background: #38bdf8; color: #07131f; }
 .page-home .hero-buttons .btn-primary:hover { background: #7dd3fc; }
-.page-home .hero-buttons .btn-outline { border-color: #475569; color: #f8fafc; }
+.page-home .hero-buttons .btn-outline { border-color: #475569; background: rgba(255, 255, 255, .03); color: #f8fafc; }
 .page-home .home-stack { border-color: rgba(255, 255, 255, .08); background: #111827; }
 .page-home .home-stack-heading .eyebrow { color: #f8fafc; }
 .page-home .highlight-card {
@@ -3048,6 +3071,7 @@ body.page-contact.light-mode .cv-card { border-color: #e2e8f0; background: #fff;
 }
 .page-about .page-hero::after {
   background-image: linear-gradient(90deg, #090d16 0%, rgba(9, 13, 22, .28) 58%, rgba(9, 13, 22, .08)), linear-gradient(0deg, #090d16 0%, transparent 65%), url('../assets/images/Profile.png');
+  background-position: center 12%;
 }
 .page-experience .page-hero::after {
   background-image: linear-gradient(90deg, #090d16 0%, rgba(9, 13, 22, .28) 58%, rgba(9, 13, 22, .08)), linear-gradient(0deg, #090d16 0%, transparent 65%), url('../assets/images/campus-buzz.png');
@@ -3060,6 +3084,7 @@ body.page-contact.light-mode .cv-card { border-color: #e2e8f0; background: #fff;
 }
 .page-contact .page-hero::after {
   background-image: linear-gradient(90deg, #090d16 0%, rgba(9, 13, 22, .28) 58%, rgba(9, 13, 22, .08)), linear-gradient(0deg, #090d16 0%, transparent 65%), url('../assets/images/Profile.png');
+  background-position: center 12%;
 }
 body.page-about.light-mode .page-hero::after,
 body.page-experience.light-mode .page-hero::after,
@@ -3068,11 +3093,11 @@ body.page-projects.light-mode .page-hero::after,
 body.page-contact.light-mode .page-hero::after {
   background-image: linear-gradient(90deg, #f1f5f9 0%, rgba(241, 245, 249, .24) 58%, rgba(241, 245, 249, .08)), linear-gradient(0deg, #f1f5f9 0%, transparent 65%), var(--page-hero-image);
 }
-body.page-about.light-mode .page-hero::after { --page-hero-image: url('../assets/images/Profile.png'); }
+body.page-about.light-mode .page-hero::after { --page-hero-image: url('../assets/images/Profile.png'); background-position: center 12%; }
 body.page-experience.light-mode .page-hero::after { --page-hero-image: url('../assets/images/campus-buzz.png'); }
 body.page-services.light-mode .page-hero::after { --page-hero-image: url('../assets/images/AI-Powered E-Commerce.png'); }
 body.page-projects.light-mode .page-hero::after { --page-hero-image: url('../assets/images/Smarwaste.jpg'); }
-body.page-contact.light-mode .page-hero::after { --page-hero-image: url('../assets/images/Profile.png'); }
+body.page-contact.light-mode .page-hero::after { --page-hero-image: url('../assets/images/Profile.png'); background-position: center 12%; }
 @media (max-width: 760px) {
   .page-about .page-hero::after,
   .page-experience .page-hero::after,
