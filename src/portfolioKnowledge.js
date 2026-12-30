@@ -225,7 +225,7 @@ export const portfolioKnowledge = {
         'Featured in The Star as a student-led waste-management innovation.'
       ],
       links: {
-        github: 'https://github.com/Elly739/Smartwaste.ke',
+        github: 'https://github.com/Elly739/SmartWaste',
         press: 'https://www.the-star.co.ke/technology/2026-04-30-from-campus-to-clean-cities-zetech-student-unveils-smartwaste-innovation'
       }
     },
