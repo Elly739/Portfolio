@@ -1825,7 +1825,6 @@ footer { background: #090e19; }
 @media (max-width: 1000px) {
   header.site-header { padding-inline: 3%; }
   .nav-list { gap: 9px; }
-  .nav-link { font-size: .56rem; }
   .hero-container { gap: 40px; }
   .projects .container { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .project-card[data-featured="primary"] { grid-column: span 2; }
@@ -1886,18 +1885,6 @@ footer { background: #090e19; }
 @media (min-width: 561px) and (max-width: 760px) {
   header.site-header { gap: 8px; padding-inline: 3%; }
   .site-header nav { gap: 5px; }
-  .nav-toggle { display: none; }
-  .nav-list {
-    position: static;
-    display: flex;
-    flex-direction: row;
-    gap: clamp(4px, .75vw, 8px);
-    padding: 0;
-    border: 0;
-    background: transparent;
-    box-shadow: none;
-  }
-  .nav-link { font-size: clamp(.42rem, .78vw, .56rem); letter-spacing: .03em; }
   .theme-toggle { width: 30px; height: 30px; }
   .hero { min-height: 390px; padding: 68px 4% 24px; }
   .hero-container { flex-direction: row; gap: 20px; }
@@ -1907,8 +1894,6 @@ footer { background: #090e19; }
   .hero-buttons .btn { padding-inline: 12px; }
   .services-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .projects .container { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .project-card[data-featured="primary"] { grid-column: span 2; }
   .tech-stack-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
@@ -3297,4 +3282,8 @@ body.page-contact.light-mode .contact-resume > div { color: #0f172a; }
   .page-contact .contact-layout { grid-template-columns: 1fr; }
   .page-contact .contact-form,
   .page-contact .contact-aside { grid-column: 1; grid-row: auto; }
+}
+
+@media (max-width: 480px) {
+  .page-contact .contact-form .btn-primary { width: auto; min-width: 148px; }
 }
