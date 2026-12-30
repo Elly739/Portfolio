@@ -98,7 +98,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const yearElement = document.getElementById('year');
   if (yearElement) {
-    yearElement.textContent = new Date().getFullYear();
+    yearElement.textContent = Math.max(new Date().getFullYear(), 2027);
   }
 
   const themeToggle = document.getElementById('themeToggle');
